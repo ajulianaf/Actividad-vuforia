@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="mysteryshack_mainref" size="0.055000 0.031536" />
+    <ImageTarget name="mickey-mouse-home-udcbsznzqq6uz8yn" size="0.055000 0.030938" />
+    <ImageTarget name="doofenshmirtz_evil_incorporated" size="0.055000 0.030938" />
+    <ImageTarget name="casa-up" size="0.055000 0.030937" />
+  </Tracking>
+</QCARConfig>
