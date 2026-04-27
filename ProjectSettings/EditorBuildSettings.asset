@@ -8,6 +8,21 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Inicio.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Image Target.unity
+    guid: afd5ba9b3991265419d7424b5c35e204
+  - enabled: 1
+    path: Assets/Scenes/Multi Target.unity
+    guid: 7652c6faf9edacb478ffa74551dc92f8
+  - enabled: 1
+    path: Assets/Scenes/GroundPlane.unity
+    guid: eeac10b7e47dcf34486e2e4cfe9695e3
+  - enabled: 1
+    path: Assets/Scenes/Joystic.unity
+    guid: 99cce205f40dd6a4cb9cba7213692e47
   m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: e29cf404c6b40c941956c42d590d4387, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 191daba4e602ca64794dca6480c64644, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: a6a453e3c0854914daa846c029a7eb54, type: 2}
   m_UseUCBPForAssetBundles: 0
